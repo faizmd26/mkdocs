@@ -52,6 +52,10 @@ home page being displayed:
 
 ![The MkDocs live server](img/screenshot.png)
 
+If you see `Address already in use`, another process may be using port 8000.
+To preview your site on a different port, run
+`mkdocs serve --dev-addr 127.0.0.1:8001` and open <http://127.0.0.1:8001/>.
+
 The dev-server also supports auto-reloading, and will rebuild your documentation
 whenever anything in the configuration file, documentation directory, or theme
 directory changes.
